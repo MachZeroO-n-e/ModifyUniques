@@ -4,7 +4,8 @@ Read this first. Players should read `README.txt`; how the mod works is in `READ
 
 ## Current state (30 December 2026)
 
-- Current version: **0.8.8**. Nothing has been published yet, as far as this repository shows.
+- Current version: **0.8.8**. Published 30 December 2026 as release `v0.8.8` at
+  github.com/MachZeroO-n-e/ModifyUniques, with `ModifyUniques.asi`, `README.txt` and both license files attached.
 - The mod is a VISE plugin, one file: `ModifyUniques.asi`. It puts suppressors on unique guns in GTA VI story mode.
 - It is for Vodka-Continued only, with game version 1.0.2.1 and VISE (tested with 0.9.7 and 1.2.2).
 - All simulated tests pass. In the real game, 0.8.8 loads and puts a suppressor on and off (Gun Nut SMS-01). The other
@@ -15,6 +16,10 @@ Read this first. Players should read `README.txt`; how the mod works is in `READ
 On 30 December 2026 the history was replaced on purpose, at the author's request. There was one earlier local commit, made
 before the project's files were cleaned up. It had never been pushed. The first commit you see now is the real starting
 point, and nothing is missing. If you have an older clone or copy, don't merge or push it: start from this one.
+
+The repository uses the **SHA-256** hash algorithm. GitHub rejects pushes from SHA-1 repositories, so a local repo made
+with a plain `git init` will not push until it is re-created with `git init --object-format=sha256` and the commit made
+again.
 
 Changed since that earlier commit (version 0.8.5):
 
