@@ -55,6 +55,10 @@ Don't include `test.exe`, `test-plugin.dll`, `tools/` or any save backups.
 4. Keep the documents about Vodka-Continued only. Backing up saves is an optional install step.
 5. Never change the game's own files. Back up the saves before installing a build on the author's PC:
    `update-plugin.ps1` does both, and stops if the game is running.
+6. Agent roles: one agent develops the mod — source, version numbers, tests. The other agent publishes it to
+   GitHub — verification, commit, push, the release and its assets, and the published notes. The publishing agent
+   builds only when the handoff or the author asks it to, and does not change the mod's source or version
+   numbers unless asked.
 
 ## Changing the code
 
