@@ -1048,9 +1048,9 @@ VISE_PLUGIN_ENTRY(const vise_host_api_v1* host, vise_plugin_info_v1* info) {
         g_host = nullptr;
         return s;
     }
-    static const char name[] = "modify-uniques", version[] = "0.8.8", author[] = "ModifyUniques";
+    static const char name[] = "modify-uniques", version[] = "0.8.9", author[] = "ModifyUniques";
     *info = vise_plugin_info_v1{sizeof(*info), VISE_ABI_MAJOR, VISE_ABI_MINOR, {name, sizeof(name) - 1}, {version, sizeof(version) - 1}, {author, sizeof(author) - 1}};
-    say(VISE_LOG_INFO, "0.8.8 loaded: F11 with a unique gun in hand");
+    say(VISE_LOG_INFO, "0.8.9 loaded: F11 with a unique gun in hand");
     return VISE_OK;
 }
 

@@ -1,4 +1,4 @@
-MODIFYUNIQUES 0.8.8
+MODIFYUNIQUES 0.8.9
 ===================
 
 Put silencers on unique weapons in GTA VI story mode while keeping their
@@ -43,7 +43,7 @@ MANUAL INSTALL
 To check that it loaded, open vise.log in the Vodka-Continued folder and look
 for this line:
 
-       [ModifyUniques] 0.8.8 loaded
+       [ModifyUniques] 0.8.9 loaded
 
 To update, close the game and replace ModifyUniques.asi with the new one.
 

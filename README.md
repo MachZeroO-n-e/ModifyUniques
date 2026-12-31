@@ -2,7 +2,7 @@
 
 Silencers on unique guns, keeping their look. For Vodka-Continued only, with GTA VI 1.0.2.1 (Xbox build) and VISE (tested with 0.9.7 and 1.2.2).
 
-**State (30 December 2026): 0.8.8. New since 0.8.5: the messages on screen all say suppressor, as the game does. Passes the simulated tests; in the game it loads and puts a suppressor on and off. 0.8.5 is confirmed in the game: silencers as Jason and as Lucia, also after saving and a restart, the weapon wheel's badge and fitting, and taking off the Chromium W-10's built-in silencer. Silencers went on nine uniques: Gun Nut SMS-01, Unpacked Comshot 12, Final Chapter KVGA-12, Mahi Nipper .38, Chromium W-10, Eris Fresh DSG, Drug Mule KZ-59, Smuggler Gorse 425, CPD Moreland 850.**
+**State (30 December 2026): 0.8.9. New since 0.8.8: the backup scripts only cover the saves and this mod; the plugin itself only has a new version number. 0.8.9 passes the simulated tests; in the game, 0.8.8 loads and puts a suppressor on and off. 0.8.5 is confirmed in the game: silencers as Jason and as Lucia, also after saving and a restart, the weapon wheel's badge and fitting, and taking off the Chromium W-10's built-in silencer. Silencers went on nine uniques: Gun Nut SMS-01, Unpacked Comshot 12, Final Chapter KVGA-12, Mahi Nipper .38, Chromium W-10, Eris Fresh DSG, Drug Mule KZ-59, Smuggler Gorse 425, CPD Moreland 850.**
 
 ## Use
 
@@ -24,11 +24,14 @@ Without `ModifyUniques.txt` the Chromium W-10 has its built-in silencer again; n
 
 ## Restore a save backup
 
-Close the game. In the Vodka-Continued launcher, **Settings > Launcher > Folders** shows where your saves are. Rename the
-`saves` folder there, then copy a `saves` folder from a backup into its place.
-The scripts put backups in `ModifyUniques save backups`, next to this folder.
-`mod-progress` in each backup holds Vice Living's progress files and the scripts' saved data (the casino's). The first
-backup has Vice Living's whole folder, later ones only its progress files.
+The scripts put backups in `ModifyUniques save backups`, next to this folder. Each backup holds two folders: `saves`, and
+`plugin` with this mod's installed files.
+
+1. Close the game.
+2. In the Vodka-Continued launcher, **Settings > Launcher > Folders** shows where your saves are. Rename the `saves` folder there.
+3. Copy the `saves` folder from the backup into its place.
+
+Older backups may also contain a `mod-progress` folder, which you can ignore.
 
 ## How it works
 
@@ -48,7 +51,7 @@ Not known yet: whether each silencer lines up on the other unique bodies.
 - `plugin`: source, tests and `build.sh` (builds and tests, installs nothing). Uses code and data from Kerosene and VISE (both MIT).
 - `update-plugin.ps1`: backs up the saves, checks the copy, then installs the built plugin.
 - `tools`: the portable Zig compiler. Delete it if you don't need to build the plugin again.
-- `backup-saves.ps1`: only makes a checked backup of the saves, mod progress and this mod. Close the game first.
+- `backup-saves.ps1`: only makes a checked backup of the saves and this mod. Close the game first.
 - `check-script`: see above.
 - `README.txt`: manual install, for players.
 - `AGENTS.md`: current state, release steps and rules, for coding agents.
