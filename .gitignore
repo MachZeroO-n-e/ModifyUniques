@@ -1,0 +1,9 @@
+# Portable Zig toolchain + build cache (~600 MB, regenerable)
+# README: "Delete it if you don't need to build the plugin again."
+tools/
+
+# Personal save-game backups (~390 MB)
+save-backups/
+
+# Built plugin output — regenerate with plugin/build.sh
+plugin/out/
